@@ -23,6 +23,12 @@
 git+https://github.com/ZiOstudio/dsh-timeline-dock-autofade.git
 ```
 
+如果网络访问 `github.com` 不方便，索引源也可以直接填 JSON 直链：
+
+```text
+https://raw.githubusercontent.com/ZiOstudio/dsh-timeline-dock-autofade/main/index.json
+```
+
 ## 怎么更新
 
 - **发现页（带索引源）**：作者发布新版本后，卡片显示「有新版本」，点开按提示更新到最新版即可。
