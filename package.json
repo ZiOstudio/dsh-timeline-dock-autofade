@@ -1,6 +1,6 @@
 {
   "name": "@zio/timeline-dock-autofade",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "type": "module",
   "description": "Fades the completed timeline task bar under the composer after a short pause.",
   "license": "MIT",
