@@ -1,0 +1,3 @@
+- insert:
+    - id: timeline-dock-autofade
+      name: '@zio/timeline-dock-autofade'

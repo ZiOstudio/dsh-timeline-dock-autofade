@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Timeline dock auto-fade",
+    "description": "Shows the finished task progress bar under the composer for 3 seconds, then fades it away; it comes back when a task is in progress again.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "@zio/timeline-dock-autofade",
+  "version": "1.0.1",
+  "type": "module",
+  "description": "Fades the completed timeline task bar under the composer after a short pause.",
+  "license": "MIT",
+  "author": "ZiOstudio",
+  "homepage": "https://github.com/ZiOstudio/dsh-timeline-dock-autofade#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ZiOstudio/dsh-timeline-dock-autofade.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ZiOstudio/dsh-timeline-dock-autofade/issues"
+  },
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "timeline", "progress"],
+  "engines": {
+    "dsh": ">=0.4.0-rc.1 <0.5.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}
