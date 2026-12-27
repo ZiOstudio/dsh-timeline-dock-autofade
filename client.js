@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@zio/timeline-dock-autofade',
+  id: 'dsh-timeline-dock-autofade',
   factory() {
     // 和宿主注入同一段 CSS；页面已经有宿主注入的样式时不重复添加。
     // !important 是必须的：时间线插件在 prefers-reduced-motion: reduce（Windows 关闭系统动画）

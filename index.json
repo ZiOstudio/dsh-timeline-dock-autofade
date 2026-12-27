@@ -6,7 +6,7 @@
   },
   "plugins": [
     {
-      "name": "@zio/timeline-dock-autofade",
+      "name": "dsh-timeline-dock-autofade",
       "author": "ZiOstudio",
       "homepage": "https://github.com/ZiOstudio/dsh-timeline-dock-autofade#readme",
       "repository": {
@@ -14,24 +14,10 @@
       },
       "versions": [
         {
-          "version": "1.0.2",
-          "publishTimestamp": 1798377937,
+          "version": "1.0.3",
+          "publishTimestamp": 1798378742,
           "source": {
-            "type": "git",
-            "url": "https://github.com/ZiOstudio/dsh-timeline-dock-autofade",
-            "commit": "2ce0f44063ed5db9476bc5b96ff344995baa965d"
-          },
-          "engines": {
-            "dsh": ">=0.4.0-rc.1 <0.5.0"
-          }
-        },
-        {
-          "version": "1.0.1",
-          "publishTimestamp": 1798376687,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/ZiOstudio/dsh-timeline-dock-autofade",
-            "commit": "47e003a903f28800191dcd3443e42605fdfd3500"
+            "type": "npm"
           },
           "engines": {
             "dsh": ">=0.4.0-rc.1 <0.5.0"
