@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "title": {
+    "en": "ZiO DSH plugins",
+    "zh": "ZiO 的 DSH 小插件"
+  },
+  "plugins": [
+    {
+      "name": "@zio/timeline-dock-autofade",
+      "author": "ZiOstudio",
+      "homepage": "https://github.com/ZiOstudio/dsh-timeline-dock-autofade#readme",
+      "repository": {
+        "url": "https://github.com/ZiOstudio/dsh-timeline-dock-autofade"
+      },
+      "versions": [
+        {
+          "version": "1.0.1",
+          "publishTimestamp": 1798376687,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ZiOstudio/dsh-timeline-dock-autofade",
+            "commit": "47e003a903f28800191dcd3443e42605fdfd3500"
+          },
+          "engines": {
+            "dsh": ">=0.4.0-rc.1 <0.5.0"
+          }
+        }
+      ],
+      "title": {
+        "en": "Timeline dock auto-fade",
+        "zh": "时间线进度条自动收起"
+      },
+      "description": {
+        "en": "Shows the finished task progress bar under the composer for 3 seconds, then fades it away; it comes back when a task is in progress again.",
+        "zh": "任务跑完后，输入框上方的任务进度条显示 3 秒后自动淡出收起；出现进行中的新任务时重新出现。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4Ij4KICA8cmVjdCB4PSI0IiB5PSIxMyIgd2lkdGg9IjQwIiBoZWlnaHQ9IjI0IiByeD0iOSIgZmlsbD0iIzFmMjkzNyIvPgogIDxyZWN0IHg9IjEwIiB5PSIyMSIgd2lkdGg9IjI0IiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjMzRkMzk5Ii8+CiAgPGNpcmNsZSBjeD0iMzciIGN5PSIxNCIgcj0iOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMWYyOTM3IiBzdHJva2Utd2lkdGg9IjIiLz4KICA8cGF0aCBkPSJNMzcgMTAuNXYzLjVsMi41IDEuOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWYyOTM3IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L3N2Zz4K"
+    }
+  ]
+}
